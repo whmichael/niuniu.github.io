@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的汽车展示网站</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>汽车展示网站</h1>
+        <nav>
+            <a href="#home">首页</a>
+            <a href="#gallery">车型展示</a>
+            <a href="#contact">联系我们</a>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h2>欢迎来到我的汽车世界</h2>
+        <p>这里展示各种品牌和型号的汽车，让你领略速度与激情。</p>
+    </section>
+
+    <section id="gallery">
+        <h2>车型展示</h2>
+        <div class="slideshow-container">
+            <div class="mySlides fade">
+                <img src="https://images.unsplash.com/photo-1517021897933-0e0319cfbc28" alt="汽车1">
+            </div>
+            <div class="mySlides fade">
+                <img src="https://images.unsplash.com/photo-1533106497176-45ae19e68ba2" alt="汽车2">
+            </div>
+            <div class="mySlides fade">
+                <img src="https://images.unsplash.com/photo-1549925245-179050b7c93f" alt="汽车3">
+            </div>
+            <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+            <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>联系我们</h2>
+        <form>
+            <label for="name">姓名：</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">邮箱：</label>
+            <input type="email" id="email" name="email" required>
+            <label for="message">留言：</label>
+            <textarea id="message" name="message" required></textarea>
+            <button type="submit">提交</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 汽车展示网站. 保留所有权利.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
